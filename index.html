@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Yaseen - Portfolio</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #f3f4f6;
+    }
+
+    nav {
+      background: #111;
+    }
+
+    nav a {
+      color: white !important;
+      font-weight: 500;
+    }
+
+    
+
+    .hero {
+      padding-top: 120px;
+      padding-bottom: 60px;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1551033541-2075d8363c58?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 0 20px #000;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-top: 20px;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .underline {
+      width: 80px;
+      height: 4px;
+      background: #111;
+      margin: 0 auto 30px;
+    }
+
+    #about p {
+      font-size: 1.1rem;
+      line-height: 1.9rem;
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .skill-box {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: 600;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .skill-box:hover {
+      transform: translateY(-5px);
+      background-color: cornflowerblue;
+    }
+
+    .project-card {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      background: white;
+    }
+
+    .project-card:hover {
+      transform: scale(1.02);
+    }
+
+    .project-card img {
+      height: 220px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 0;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    footer a {
+      color: white;
+      font-size: 22px;
+      margin: 0 10px;
+    }
+
+    button{
+      border-radius: 5px;
+      background-color: cornflowerblue;
+      border: solid black 1px;
+      transition: 0.7s ease;
+      padding-top: 0.5vh;
+      padding-bottom: 0.5vh;
+      padding-right: 2vh;
+      padding-left: 2vh;
+    }
+button:hover{
+  background-color: white; 
+}
+
+i{
+  transition: 0.3s ease;
+}
+i:hover{
+  color: cornflowerblue;
+}
+
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Yaseen</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <section id="home" class="hero">
+    <img src="Picture.jfif" alt="Profile Photo" />
+    <h1>Muhammad Yaseen</h1>
+    <p>Web Designer & Frontend Developer</p>
+  </section>
+
+
+  <section id="about" class="container py-5">
+    <h2 class="section-title">About Me</h2>
+    <div class="underline"></div>
+
+    <p>
+      My name is <strong>Muhammad Yaseen</strong>. I am learning web and app development and enjoy working with
+      <strong>HTML, CSS, Bootstrap, and JavaScript</strong>. I focus on creating clean, modern, and fully responsive
+      websites. I am passionate about improving my skills every day by building projects and exploring new technologies
+      in frontend development.
+    </p>
+  </section>
+
+
+  <section id="skills" class="container py-5">
+    <h2 class="section-title">Skills</h2>
+    <div class="underline"></div>
+
+    <div class="row g-3 text-center">
+      <div class="col-md-4"><div class="skill-box">HTML</div></div>
+      <div class="col-md-4"><div class="skill-box">CSS</div></div>
+      <div class="col-md-4"><div class="skill-box">Bootstrap</div></div>
+      <div class="col-md-4"><div class="skill-box">JavaScript</div></div>
+      <div class="col-md-4"><div class="skill-box">Web Designing</div></div>
+      <div class="col-md-4"><div class="skill-box">MS Office</div></div>
+    </div>
+  </section>
+
+
+  <section id="projects" class="container py-5">
+    <h2 class="section-title">Projects</h2>
+    <div class="underline"></div>
+
+    <div class="row g-4">
+
+ 
+      <div class="col-md-6">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=60" />
+          <div class="p-3">
+            <h4>Trendify Fashion Store</h4>
+            <p>Fully responsive e-commerce style website showcasing clothing products.</p>
+            <button><a class="nav-link" href="https://github.com/pirzadamuhammadyaseen6-star/TeamTrendifyProject.git">Github</a></button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=60" />
+          <div class="p-3">
+            <h4>Menu Website</h4>
+            <p>Simple food menu UI created with Html CSS Bootstrap & JavaScript.</p>
+            <button><a class="nav-link" href="https://github.com/pirzadamuhammadyaseen6-star/Menu-project.git">Github</a></button>
+          </div>
+          
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="container py-5 text-center">
+    <h2 class="section-title">Contact</h2>
+    <div class="underline"></div>
+
+    <p><strong>Email:</strong> pirzadamuhammadyaseen6@gmail.com</p>
+    <p><strong>Phone:</strong> 0311-3404105</p>
+  </section>
+
+
+  <footer>
+    <p>Follow Me</p>
+    <div>
+      <a href="https://github.com/pirzadamuhammadyaseen6-star"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/yaseen-pirzada-aa6941385/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BEB888n8WRVuXoAOzdEt95Q%3D%3D"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+    </div>
+    <p class="mt-2">© 2025 Muhammad Yaseen. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
